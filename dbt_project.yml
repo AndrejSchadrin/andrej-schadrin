@@ -1,0 +1,23 @@
+name: 'marketing_ssot'
+version: '1.0.0'
+config-version: 2
+
+profile: 'marketing_ssot'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  marketing_ssot:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table
