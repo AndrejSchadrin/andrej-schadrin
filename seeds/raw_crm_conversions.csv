@@ -1,0 +1,4 @@
+conversion_id,user_pseudo_id,converted_at,revenue_amount,currency,is_new_customer
+c_501,u_900,2026-11-02 15:00:00,250.00,USD,true
+c_502,u_901,2026-11-04 08:10:00,180.00,EUR,true
+c_503,u_902,2026-11-03 12:00:00,95.00,EUR,false
