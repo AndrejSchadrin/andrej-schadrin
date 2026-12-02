@@ -1,0 +1,6 @@
+session_id,user_pseudo_id,session_timestamp,utm_source,utm_medium,utm_campaign
+s_001,u_900,2026-11-01 09:15:00,google,cpc,us_search_brand_q4
+s_002,u_900,2026-11-02 14:20:00,facebook,paid_social,US|SOCIAL|RETARGETING|Q4
+s_003,u_901,2026-11-02 10:05:00,Google,CPC,DE_Search_NonBrand_Q4
+s_004,u_902,2026-11-02 18:45:00,(direct),(none),
+s_005,u_902,2026-11-03 11:30:00,meta,social,DE|SOCIAL|PROSPECTING|Q4
