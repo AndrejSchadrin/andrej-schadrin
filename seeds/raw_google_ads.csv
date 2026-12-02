@@ -1,0 +1,6 @@
+date_day,campaign_id,campaign_name,cost_micros,currency_code,clicks,impressions
+2026-11-01,g_101,US_Search_Brand_Q4,150000000,USD,120,3400
+2026-11-01,g_101,US_Search_Brand_Q4,150000000,USD,120,3400
+2026-11-02,g_101,US_Search_Brand_Q4,175500000,USD,142,3890
+2026-11-02,g_102,DE_Search_NonBrand_Q4,210000000,EUR,95,2900
+2026-11-03,g_102,DE_Search_NonBrand_Q4,195000000,EUR,88,2750
