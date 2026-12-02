@@ -1,0 +1,7 @@
+marketing_ssot:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'marketing_ssot.duckdb'
+      threads: 4
